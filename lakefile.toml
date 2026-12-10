@@ -1,0 +1,10 @@
+name = "lean4-sql-rewrite-guard"
+version = "1.0.1"
+description = "Constructive Lean 4 proofs for SQL three-valued logic rewrite soundness and row-level security non-interference"
+license = "Apache-2.0"
+homepage = "https://zuhalsicimkaradavut.com/sql-null/"
+keywords = ["sql", "three-valued-logic", "formal-verification", "row-level-security"]
+defaultTargets = ["SqlRewriteGuard"]
+
+[[lean_lib]]
+name = "SqlRewriteGuard"

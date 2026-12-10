@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or Lean 4 proof suite, please cite it using the metadata below."
+title: "lean4-sql-rewrite-guard: Constructive Lean 4 Proofs and SQLite Schema Gate for SQL Three-Valued Logic"
+type: software
+authors:
+  - family-names: Karadavut
+    given-names: Zuhal
+    orcid: "https://orcid.org/0009-0008-0228-3282"
+version: 1.0.1
+date-released: "2026-12-07"
+license: Apache-2.0
+repository-code: "https://github.com/zuhalsicim/lean4-sql-rewrite-guard"
+url: "https://zuhalsicimkaradavut.com/sql-null/"
+keywords:
+  - formal-verification
+  - lean4
+  - sql
+  - three-valued-logic

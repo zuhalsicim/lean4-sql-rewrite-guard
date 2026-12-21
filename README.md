@@ -1,8 +1,19 @@
 # lean4-sql-rewrite-guard
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24948711.svg)](https://doi.org/10.5281/zenodo.24948711)
+Machine-checked Lean 4.36.0 proofs paired with an executable SQLite 3 schema gate showing when a `NOT IN` to `NOT EXISTS` query rewrite or `OR` predicate breaks under three-valued logic and mismatched collations, and when `STRICT` `NOT NULL` integer schemas make it provably safe.
 
-Machine-checked Lean 4 proofs paired with an executable SQLite schema gate showing when an LLM SQL rewrite breaks under three-valued logic and when a database schema makes it provably safe.
+**Interactive browser demo:** [SQL Three-Valued Logic Lab](https://zuhalsicimkaradavut.com/sql-null/) · **Full 10-rule suite:** [sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard) · **Author:** [Zuhal Karadavut](https://zuhalsicimkaradavut.com)
+
+```sh
+lean SqlRewriteGuard.lean && python3 verify_sql_guard.py
+```
+
+<p align="left">
+  <a href="https://github.com/zuhalsicim/lean4-sql-rewrite-guard/actions/workflows/ci.yml"><img src="https://github.com/zuhalsicim/lean4-sql-rewrite-guard/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://doi.org/10.5281/zenodo.24948711"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948711.svg" alt="DOI"></a>
+  <a href="lean-toolchain"><img src="https://img.shields.io/badge/Lean-4.36.0-1B6B73.svg" alt="Lean 4.36.0"></a>
+  <a href="SqlRewriteGuard.lean"><img src="https://img.shields.io/badge/sorry-0-1B6B73.svg" alt="0 sorry"></a>
+</p>
 
 ## What is proved in `SqlRewriteGuard.lean` (zero `sorry`)
 

@@ -1,3 +1,5 @@
+> **Archived note:** Active development moved into [vericore v1.1.0](https://github.com/zuhalsicim/vericore) (`vericore-sql` and three-valued SQL Lean 4 theorems).
+
 # lean4-sql-rewrite-guard
 
 Machine-checked Lean 4.36.0 proofs paired with an executable SQLite 3 schema gate showing when a `NOT IN` to `NOT EXISTS` query rewrite or `OR` predicate breaks under three-valued logic and mismatched collations, and when `STRICT` `NOT NULL` integer schemas make it provably safe.

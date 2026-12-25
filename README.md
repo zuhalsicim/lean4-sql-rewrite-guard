@@ -2,6 +2,15 @@
 
 # lean4-sql-rewrite-guard
 
+<p>
+  <a href="https://github.com/zuhalsicim/lean4-sql-rewrite-guard/releases/latest"><img src="https://img.shields.io/github/v/release/zuhalsicim/lean4-sql-rewrite-guard" alt="Latest Release"></a>
+  <a href="https://zuhalsicimkaradavut.com/sql-null/"><img src="https://img.shields.io/badge/Live%20Demo-sql--null-1d4ed8" alt="Live Demo"></a>
+  <a href="https://github.com/zuhalsicim/lean4-sql-rewrite-guard/actions/workflows/ci.yml"><img src="https://github.com/zuhalsicim/lean4-sql-rewrite-guard/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="lean-toolchain"><img src="https://img.shields.io/badge/Lean-4.36.0-1B6B73.svg" alt="Lean 4.36.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.24948711"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948711.svg" alt="DOI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-1B6B73.svg" alt="License: Apache-2.0"></a>
+</p>
+
 Machine-checked Lean 4.36.0 proofs paired with an executable SQLite 3 schema gate showing when a `NOT IN` to `NOT EXISTS` query rewrite or `OR` predicate breaks under three-valued logic and mismatched collations, and when `STRICT` `NOT NULL` integer schemas make it provably safe.
 
 **Interactive browser demo:** [SQL Three-Valued Logic Lab](https://zuhalsicimkaradavut.com/sql-null/) · **Full 10-rule suite:** [sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard) · **Author:** [Zuhal Karadavut](https://zuhalsicimkaradavut.com)
